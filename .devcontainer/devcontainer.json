@@ -1,0 +1,9 @@
+{
+  "name": "Cluedo",
+  "image": "mcr.microsoft.com/devcontainers/php:8",
+  "forwardPorts": [8080],
+  "portsAttributes": {
+    "8080": { "label": "Site Cluedo" }
+  },
+  "postAttachCommand": "php -S 0.0.0.0:8080"
+}
